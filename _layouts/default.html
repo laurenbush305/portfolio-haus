@@ -11,7 +11,7 @@
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
 <link rel="alternate icon" href="{{ '/assets/images/favicon.ico' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
-<meta name="theme-color" content="#1C1A2E">
+<meta name="theme-color" content="#102C50">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Portfolio Haus">
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
@@ -20,7 +20,7 @@
 <meta property="og:image" content="{{ page.image | absolute_url }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Portfolio Haus. Strong work deserves a message that can carry it.">
+<meta property="og:image:alt" content="Portfolio Haus. Strategic communications and messaging.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ page.title | default: site.title | escape }}">
 <meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
@@ -28,8 +28,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Libre+Baskerville:ital,wght@0,700;1,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
+{% if page.first_pass %}<link rel="stylesheet" href="{{ '/assets/css/first-pass-home.css' | relative_url }}">{% else %}<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">{% endif %}
 {% if page.extra_css %}{% for css in page.extra_css %}<link rel="stylesheet" href="{{ css | relative_url }}">{% endfor %}{% endif %}
+<link rel="stylesheet" href="{{ '/assets/css/first-pass-shared.css' | relative_url }}">
 {% if page.signal %}<link rel="stylesheet" href="{{ '/assets/css/haus-signal.css' | relative_url }}">{% endif %}
 <script type="application/ld+json">
 {
