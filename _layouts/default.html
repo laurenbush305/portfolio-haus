@@ -11,7 +11,7 @@
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
 <link rel="alternate icon" href="{{ '/assets/images/favicon.ico' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
-<meta name="theme-color" content="#102C50">
+<meta name="theme-color" content="#a4f1f3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Portfolio Haus">
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
@@ -39,10 +39,11 @@
  "@id":{{ '/#studio' | absolute_url | jsonify }}, "name":"Portfolio Haus",
  "url":{{ '/' | absolute_url | jsonify }}, "description":{{ site.description | jsonify }},
  "image":{{ '/assets/images/og-image.png' | absolute_url | jsonify }},
- "email":{{ site.email | jsonify }}, "areaServed":"US",
+ "email":{{ site.email | jsonify }}, "areaServed":"US", "address":{"@type":"PostalAddress","addressLocality":"Atlanta","addressRegion":"GA","addressCountry":"US"},
  "hasOfferCatalog":{"@type":"OfferCatalog","name":"Portfolio Haus services","itemListElement":[
-  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Institutional strategic communications","url":{{ '/institutions/' | absolute_url | jsonify }}}},
-  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Founder messaging","url":{{ '/founders/' | absolute_url | jsonify }}}}
+  {"@type":"Offer","itemOffered":{"@type":"Service","name":"The Finish Line project finishing","url":{{ '/ways-to-work/' | absolute_url | jsonify }}}},
+  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Atlanta strategic communications and interim coverage","url":{{ '/ways-to-work/' | absolute_url | jsonify }}}},
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"If I'm Out coverage kit and Haus Shop editorial tools","url":{{ '/tools/' | absolute_url | jsonify }}}}
  ]},
  "founder":{"@type":"Person","name":"Lauren Bush","jobTitle":"Founder & Principal Strategist","sameAs":[{{ site.linkedin | jsonify }}]},
  "sameAs":[{{ site.linkedin | jsonify }}]
