@@ -1,0 +1,119 @@
+/* Portfolio Haus — D Violet After Dark (Lauren's pick, Dec 19, 2026)
+   Aqua Splash leads. Electric aqua + hot pink carry energy.
+   True violet is a signal only — lines, focus, small labels — never a sad background.
+   Warm humble earth (clay) appears sparingly as a grounding accent. */
+:root{
+  --ph-aqua:#7FD1D4;          /* Aqua Splash, lead */
+  --ph-aqua-airy:#A4F1F3;
+  --ph-aqua-electric:#12E2E7;
+  --ph-aqua-pale:#E7FBFC;
+  --ph-aqua-ink:#0A6F80;
+  --ph-violet:#8B2EFF;        /* signal only */
+  --ph-pink:#FF2D6F;
+  --ph-black:#0B0B10;
+  --ph-white:#FFFFFF;
+  --ph-clay:#C96F4A;          /* humble earth, sparingly */
+  --navy:#0B0B10;
+  --gold:#7FD1D4;
+  --cream:#FFFFFF;
+  --cream-dim:#E7FBFC;
+  --coral:#8B2EFF;
+  --wine:#0B0B10;
+  --ink-soft:#33424A;
+  --line:rgba(11,11,16,.18);
+}
+html{background:var(--ph-white)}
+body{background:var(--ph-white);color:var(--ph-black)}
+::selection{background:var(--ph-aqua-electric);color:var(--ph-black)}
+:where(a,button,input,textarea,select,summary):focus-visible{outline:3px solid var(--ph-violet);outline-offset:4px}
+
+/* Signal lines: aqua -> violet -> pink, thin and bright */
+.haus-lines{width:88px}
+.haus-lines span{height:3px;background:linear-gradient(90deg,var(--ph-aqua-electric),var(--ph-violet),var(--ph-pink))}
+.haus-lines span+span{opacity:1;background:var(--ph-aqua)}
+.eyebrow,.kicker{color:var(--ph-violet)}
+.page-header .eyebrow,.tool-hero .eyebrow,.hero .eyebrow{color:var(--ph-aqua-electric)}
+
+/* Nav + footer: crisp black structure, aqua/pink signals */
+.site-nav{background:var(--ph-white);color:var(--ph-black);border-bottom:3px solid var(--ph-black)}
+.nav-links a{color:var(--ph-black)}
+.nav-links a:hover,.nav-links a[aria-current=page]{color:var(--ph-black);text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--ph-pink);text-decoration-thickness:3px}
+.nav-links .nav-start{background:var(--ph-black);color:var(--ph-white);box-shadow:5px 5px 0 var(--ph-pink)}
+.nav-links .nav-start:hover{background:var(--ph-violet);color:var(--ph-white)}
+.site-footer{background:var(--ph-black);color:var(--ph-white);border-top:4px solid var(--ph-aqua)}
+.site-footer p,.footer-inner{color:var(--ph-aqua-pale)}
+.footer-links a:hover{color:var(--ph-aqua-electric)}
+
+/* Interior headers: black broadcast band, aqua type, violet signal rule */
+.page-header,.closing-band,.tool-hero{background:var(--ph-black);color:var(--ph-white);border-bottom:6px solid var(--ph-aqua)}
+.page-header h1,.tool-hero h1{color:var(--ph-white)}
+.page-header .lede,.tool-hero .tool-sub{color:var(--ph-aqua-pale)}
+.tool-hero .tool-promise{color:var(--ph-aqua);border-left:3px solid var(--ph-pink)}
+.private-badge{border-color:var(--ph-aqua-electric);color:var(--ph-aqua-electric)}
+.transit-line span{background:var(--ph-aqua-electric)}
+.transit-line span.t-mid{background:var(--ph-pink)}
+.transit-line span.t-off{background:rgba(255,255,255,.22)}
+
+/* Aqua-led sections and cards */
+.tinted,.proof-strip,.inquiry-review,.tool-body{background:var(--ph-aqua-pale)}
+.way-card,.room-card,.path-card,.case-study,.index-card,.tool-panel,.brief-doc,.quick-read{background:var(--ph-white);border:1px solid var(--ph-black);border-top:5px solid var(--ph-aqua);box-shadow:8px 8px 0 rgba(127,209,212,.45)}
+.index-card{border-top-color:var(--ph-violet)}
+.tool-feature{background:var(--ph-black);color:var(--ph-white);border-top:5px solid var(--ph-pink);box-shadow:10px 10px 0 rgba(139,46,255,.35)}
+.tool-feature .tagline{color:var(--ph-aqua-electric)}
+.tool-feature .desc,.tool-feature .tool-meta{color:var(--ph-aqua-pale)}
+.tool-tag.public{background:var(--ph-aqua);color:var(--ph-black)}
+.tool-tag.private{color:var(--ph-violet);border-color:var(--ph-violet)}
+.studio-note,.receive-item{border-left:4px solid var(--ph-clay)}
+.note-label,.detail-label,.label{color:var(--ph-violet)}
+
+/* CTAs: black button, pink offset, violet hover; aqua secondary */
+.btn,.cta{border-radius:0}
+.btn-gold,.btn-tool.primary{background:var(--ph-aqua);border-color:var(--ph-black);color:var(--ph-black);box-shadow:5px 5px 0 var(--ph-pink)}
+.btn-gold:hover,.btn-tool.primary:hover{background:var(--ph-aqua-electric);color:var(--ph-black)}
+.btn-outline-navy,.btn-tool{border-color:var(--ph-black);color:var(--ph-black)}
+.btn-outline-navy:hover,.btn-tool:hover{background:var(--ph-black);color:var(--ph-white)}
+.btn-outline-cream{border-color:var(--ph-white);color:var(--ph-white)}
+.btn-outline-cream:hover{background:var(--ph-aqua);border-color:var(--ph-aqua);color:var(--ph-black)}
+.text-link:hover{color:var(--ph-violet)}
+
+/* Forms + diagnostic states */
+.intake-form input,.intake-form select,.intake-form textarea,.field input[type="text"],.field input[type="date"],.field select,.field textarea{background:var(--ph-white);border:1px solid var(--ph-black)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid var(--ph-aqua-electric);border-color:var(--ph-black)}
+.quiz-option,.rate-group label{background:var(--ph-white);border-color:rgba(11,11,16,.25)}
+.quiz-option:hover,.rate-group label:hover{border-left-color:var(--ph-pink);background:var(--ph-aqua-pale)}
+.quiz-option.selected,.rate-group label.checked{border-left-color:var(--ph-violet);background:var(--ph-aqua-pale)}
+.progress-cells span.done,.progress-track .progress-fill{background:var(--ph-aqua)}
+.progress-cells span.now{background:var(--ph-pink)}
+.signal-legend li::before,.signal-ticks span.on-low{background:var(--ph-aqua)}
+.signal-legend li.lg-mid::before,.signal-ticks span.on-mid{background:var(--ph-pink)}
+.signal-legend li.lg-high::before,.signal-ticks span.on-high{background:var(--ph-violet)}
+.result-badge,.result-next{background:var(--ph-black);border-top:5px solid var(--ph-aqua)}
+.result-kicker,.result-next h3{color:var(--ph-aqua-electric)}
+.result-plain{color:var(--ph-pink)}
+.result-section.risk{background:var(--ph-black);border-left:5px solid var(--ph-pink)}
+.stabilize-callout{background:var(--ph-aqua-pale);border-left:4px solid var(--ph-clay)}
+.brief-flag.low{background:var(--ph-aqua-pale);border-color:var(--ph-aqua);color:var(--ph-black)}
+.brief-flag.mid{background:#FFE3EE;border-color:var(--ph-pink);color:var(--ph-black)}
+.brief-flag.high{background:var(--ph-violet);border-color:var(--ph-violet);color:var(--ph-white)}
+
+/* Homepage (standalone) accents */
+.hero-art,.relief,.tools,.contact{background:var(--ph-aqua)}
+.hero h1 .last{background:linear-gradient(transparent 63%,var(--ph-aqua-electric) 63%)}
+.kicker{color:var(--ph-violet)}
+.cta{background:var(--ph-black);border-color:var(--ph-black);color:var(--ph-white);box-shadow:5px 5px 0 var(--ph-pink)}
+.cta:hover{background:var(--ph-violet);color:var(--ph-white)}
+.cta.light{background:var(--ph-white);color:var(--ph-black);box-shadow:5px 5px 0 var(--ph-aqua)}
+.cta.light:hover{background:var(--ph-aqua-electric);color:var(--ph-black)}
+.nav a:hover,.text-link:hover{color:var(--ph-violet)}
+.gallery figure,.shop-art figure{border-top:5px solid var(--ph-aqua)}
+.gallery figure:nth-child(2),.shop-art figure:nth-child(2){border-top-color:var(--ph-pink)}
+.gallery figure:nth-child(3){border-top-color:var(--ph-violet)}
+.gallery figcaption,.shop-art figcaption,.art-figure figcaption{border-bottom:2px solid var(--ph-clay);padding-bottom:6px}
+.product{border:1px solid var(--ph-black);box-shadow:14px 18px 0 rgba(139,46,255,.28)}
+.product-link{color:var(--ph-violet)}
+.proof-art,.portrait{background:var(--ph-aqua)}
+.stat{color:var(--ph-black)}
+.receipt{border-bottom-color:var(--ph-black)}
+.form{border:1px solid var(--ph-black);box-shadow:10px 10px 0 rgba(255,45,111,.25)}
+.copy-btn{border-color:var(--ph-black)}
+.copy-btn:hover{background:var(--ph-aqua)}

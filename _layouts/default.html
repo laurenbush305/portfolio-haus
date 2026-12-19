@@ -11,7 +11,7 @@
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
 <link rel="alternate icon" href="{{ '/assets/images/favicon.ico' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
-<meta name="theme-color" content="#a4f1f3">
+<meta name="theme-color" content="#7fd1d4">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Portfolio Haus">
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
@@ -33,6 +33,7 @@
 {% if page.extra_css %}{% for css in page.extra_css %}<link rel="stylesheet" href="{{ css | relative_url }}">{% endfor %}{% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/first-pass-shared.css' | relative_url }}">
 {% if page.signal %}<link rel="stylesheet" href="{{ '/assets/css/haus-signal.css' | relative_url }}">{% endif %}
+<link rel="stylesheet" href="{{ '/assets/css/violet-after-dark.css' | relative_url }}">
 <script type="application/ld+json">
 {
  "@context":"https://schema.org", "@type":"ProfessionalService",
