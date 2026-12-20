@@ -1,0 +1,43 @@
+/* Portfolio Haus / four ways in. Extends the approved live homepage. */
+:root{--pillar-violet:#6621be}
+.hero-copy .kicker,.pillar-split .kicker,.pillars .kicker,.contact .kicker{color:var(--pillar-violet)}
+.hero-copy>.lead{max-width:38ch}
+.pillars{border-block:1px solid var(--ph-black)}
+.pillar-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--ph-black)}
+.pillar-index a{min-width:0;position:relative;padding:25px clamp(15px,2vw,31px) 52px;min-height:159px;display:grid;align-content:start;gap:12px;background:#fff;border-top:5px solid var(--ph-aqua);transition:background .2s}
+.pillar-index a+a{border-left:1px solid var(--ph-black)}
+.pillar-index a:nth-child(2){border-top-color:var(--ph-pink)}
+.pillar-index a:nth-child(3){border-top-color:var(--ph-aqua-electric)}
+.pillar-index a:nth-child(4){border-top-color:var(--ph-violet)}
+.pillar-index a:hover{background:var(--ph-aqua-pale)}
+.pillar-index a span{font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:.73rem}
+.pillar-index a strong{font:500 clamp(23px,2.16vw,35px)/1.12 var(--serif);letter-spacing:-.04em;max-width:17ch}
+.pillar-index b{position:absolute;bottom:15px;right:19px;color:var(--pillar-violet);font-weight:400;font-size:23px;line-height:1}
+.pillar-split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(35px,7vw,108px);border-bottom:1px solid var(--ph-black)}
+.pillar-split h2{margin:12px 0 21px;max-width:14ch}
+.pillar-lead{font-size:clamp(18px,1.7vw,24px);line-height:1.45;margin-bottom:16px;max-width:42ch}
+.pillar-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:25px}
+.pillar-links a{min-height:38px;overflow-wrap:anywhere}
+.ways-list{display:grid;grid-template-columns:minmax(100px,.48fr) 1fr;border-top:1px solid var(--ph-black);margin-top:28px;max-width:560px}
+.ways-list>*{border-bottom:1px solid var(--line);padding:9px 0}
+.ways-list strong{padding-right:14px}
+.editorial-art{margin:0;min-width:0}
+.editorial-art img{aspect-ratio:5/4;object-fit:cover;object-position:50% 49%;background:var(--ph-aqua-pale)}
+.editorial-art figcaption{display:flex;justify-content:space-between;gap:12px;padding-block:10px;border-bottom:2px solid var(--ph-clay);font-size:.82rem;font-weight:600}
+.editorial-art figcaption span{font-weight:400;text-align:right}
+.pillar-light{background:var(--ph-white)}
+.pillar-course{background:var(--ph-aqua-pale)}
+.pillar-course .course-note{position:relative;margin:0;padding:clamp(23px,4vw,47px);background:#fff;border:1px solid var(--ph-black);border-top:5px solid var(--ph-pink);box-shadow:9px 11px 0 var(--ph-aqua)}
+.course-note .course-note-line{font:500 clamp(29px,4vw,61px)/1.09 var(--serif);letter-spacing:-.05em;margin:20px 0 25px}
+.pillar-tools{position:relative}
+.pillar-tools #digital-products{position:absolute;top:0;left:0}
+.product-art img{aspect-ratio:4/5;object-position:50% 52%}
+.pillar-room{background:var(--ph-aqua-pale)}
+.room-fields{padding:12px 13px;border:1px solid #777;min-inline-size:0;margin:0}
+.room-fields legend{font-size:14px;font-weight:600;padding:0 6px}
+.contact .fine{max-width:44ch}
+@media(max-width:950px){.nav{gap:13px}.nav a{white-space:nowrap}.header{gap:15px}}
+@media(max-width:850px){.pillar-index{grid-template-columns:repeat(2,minmax(0,1fr))}.pillar-index a{min-height:143px}.pillar-index a:nth-child(3){border-left:0}.pillar-split{grid-template-columns:1fr}.editorial-art{width:100%;max-width:560px}.editorial-art img{aspect-ratio:4/3}.product-art img{aspect-ratio:4/5}.pillar-course .course-note{max-width:490px;width:calc(100% - 10px)}}
+@media(max-width:395px){.pillar-index a{padding-top:15px;min-height:144px}.pillar-index a span{font-size:.64rem}.pillar-index a strong{font-size:22px}.editorial-art figcaption{font-size:.75rem}.draft .actions{padding-bottom:5px}.pillar-split h2{font-size:36px}}
+.hero-pillars{display:none}
+@media(max-width:850px){.hero-pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 13px;padding-top:2px;max-width:390px}.hero-pillars a{border-bottom:1px solid #bcc9c9;padding:8px 0;font-size:14px;font-weight:600;display:flex;justify-content:space-between;align-items:center}.hero-pillars a::after{content:'↘';color:var(--pillar-violet);padding-left:5px}.hero-pillars a:hover{color:var(--pillar-violet)}.hero-action .text-link{display:none}}
