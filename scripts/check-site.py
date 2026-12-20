@@ -49,7 +49,7 @@ for f,p in pages.items():
    if parsed and unquote(u.fragment) not in parsed.ids:errors.append(f'{rel}: missing fragment {ref}')
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 urls={x.text for x in ET.parse(root/'sitemap.xml').findall('s:url/s:loc',ns)}
-expected=['/','/institutions/','/founders/','/work/','/about/','/start/','/method/','/receipts/','/tools/','/tools/can-they-repeat-it/']
+expected=['/','/consulting/websites-branding/','/institutions/','/founders/','/work/','/about/','/start/','/method/','/receipts/','/tools/','/tools/can-they-repeat-it/']
 assert urls=={'https://portfolio.haus'+p for p in expected},f'Unexpected sitemap: {urls}'
 for p in ['government','insights','resources','contact','ways-to-work','tools/doctrine-build-lite','tools/opportunity-readiness-brief']:
  assert 'noindex' in pages[root/p/'index.html'].meta.get('robots',''),p
@@ -57,4 +57,4 @@ for path in ['docs','tests','scripts','README.md','LAUNCH-CHECKLIST.md','Gemfile
  assert not (root/path).exists(),f'Non-site file published: {path}'
 assert 'Sitemap: https://portfolio.haus/sitemap.xml' in (root/'robots.txt').read_text()
 if errors:print('\n'.join(errors));sys.exit(1)
-print(f'PASS: {len(pages)} rendered HTML pages; internal routes/assets/fragments, metadata, JSON-LD, 10 sitemap URLs, noindex, robots, source exclusions.')
+print(f'PASS: {len(pages)} rendered HTML pages; internal routes/assets/fragments, metadata, JSON-LD, 11 sitemap URLs, noindex, robots, source exclusions.')
