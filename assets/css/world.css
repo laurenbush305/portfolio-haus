@@ -53,7 +53,7 @@ label{display:block;font-weight:600}input,textarea,select{display:block;width:10
 @media(max-width:760px){
 body{font-size:18px}.stack>*+*{margin-top:18px}
 .deep picture img{aspect-ratio:1/1;object-position:42% 60%}.deep .stack{padding:22px var(--pad) 32px}.deep h1{font-size:min(9.7vw,50px)}.deep p{font-size:18px}.deep .cta{display:block;text-align:center}
-.scene,.wide>div,.past{grid-template-columns:100%}.scene>img{min-height:0;aspect-ratio:1/1.12}.scene>.stack{padding:34px var(--pad) 58px}
+.scene,.wide>div,.past{grid-template-columns:100%}.scene>img{min-height:0}.scene:not(.poster)>img{aspect-ratio:1/1.12}.scene>.stack{padding:34px var(--pad) 58px}
 .wide>div{padding:34px var(--pad) 58px;gap:26px}.wide>img{aspect-ratio:1/1}.snap{width:62%}.past{gap:12px;padding:30px 0}
 .pair:not(.phones){grid-template-columns:100%;gap:26px}.footer-links{gap:12px 24px}.site-footer a,.footer-links a{padding:4px 0}
 }
@@ -127,7 +127,7 @@ input,textarea,select{border-color:#5b7f87;background:#f6fcfc}
 .wide>div{grid-template-columns:minmax(0,42fr) minmax(0,58fr)}
 .scene.poster>img{object-fit:cover;object-position:50% 0;padding:0}
 @media(max-width:860px){.proof{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.wide>div{grid-template-columns:100%}.posters{grid-template-columns:repeat(2,minmax(0,1fr))}.scene.poster>img{aspect-ratio:4/5}}
+@media(max-width:760px){.wide>div{grid-template-columns:100%}.posters{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.posters img{transition:none}.posters a:hover img,.posters a:focus-visible img{transform:none}}
 
 /* The club: white walls, palm shadows, bougainvillea. Aqua leads, pink is the accent. */
@@ -170,7 +170,7 @@ body{background:#fdfefd}
 @media(max-width:1000px){.deep{background:#fdfefd url(/assets/world/wall-white.webp) 100% 0/cover}.wide>div{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.proof,#testimonial .kind{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){
-.scene.flip{grid-template-columns:100%}.scene.flip>img{order:0}.scene.poster>img{aspect-ratio:auto;height:auto}
+.scene.flip{grid-template-columns:100%}.scene.flip>img{order:0}
 .snaps{grid-template-columns:repeat(2,minmax(0,1fr))}.snaps img:last-child:nth-child(3){grid-column:1/-1}
 .flower.stack{padding-bottom:150px}.flower:after{top:auto;bottom:0;width:230px;background-image:url(/assets/world/bloom-left.webp);transform:rotate(180deg);filter:none}
 .bloom-foot{padding-bottom:140px}
@@ -188,3 +188,5 @@ input,textarea,select{border-color:#10141499;background:#fff}
 .deep h1{text-shadow:0 2px 34px #0b4f7a80}.deep p{text-shadow:0 0 16px #0b4f7a99}
 @media(max-width:1000px){.deep h1,.deep p{text-shadow:none}.deep .cta{background:var(--ink)}}
 @media(min-width:1001px){.deep picture:after{content:"";position:absolute;inset:0;background:radial-gradient(58% 80% at 8% 42%,#2f4f9480,#2f5f9c5c 50%,transparent 100%)}}
+/* posters are never cropped: their headlines are part of the picture */
+.scene.poster>img{height:auto;min-height:0;max-height:none;align-self:start}
