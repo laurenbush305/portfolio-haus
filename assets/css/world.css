@@ -1,7 +1,7 @@
 @font-face{font-family:Instrument;src:url('/assets/rebrand-20261219/instrument-regular.ttf') format('truetype');font-weight:400;font-display:swap}
 @font-face{font-family:Instrument;src:url('/assets/rebrand-20261219/instrument-semibold.ttf') format('truetype');font-weight:600;font-display:swap}
 @font-face{font-family:Besley;src:url('/assets/rebrand-20261219/besley-medium.ttf') format('truetype');font-weight:500;font-display:swap}
-:root{--ink:#101414;--water:#00839f;--aqua:#85ced1;--deep:#006a7f;--sunset:#d2eff0;--coral:#c43f2e;--pad:clamp(22px,5vw,84px);--serif:Besley,Georgia,serif;--sans:Instrument,Arial,sans-serif}
+:root{--ink:#101414;--water:#00839f;--aqua:#85ced1;--deep:#006a7f;--sunset:#d2eff0;--coral:#101414;--pad:clamp(22px,5vw,84px);--serif:Besley,Georgia,serif;--sans:Instrument,Arial,sans-serif}
 *{box-sizing:border-box}[hidden]{display:none!important}
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 html.smooth{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:400 19px/1.55 var(--sans)}
@@ -90,14 +90,15 @@ body{background:#eef9f9}
 .scene,.wide,.sheet{background:linear-gradient(#ebf9f959,#ebf9f959),#e9f8f8 url(/assets/world/water-light.webp) 50% 0/1100px}
 .scene.foam>img{object-fit:contain;padding:3vw 0}
 .sand,.scene.foam{background:linear-gradient(#8bd2d566,#8bd2d566),#8bd2d5 url(/assets/world/water-aqua.webp) 30% 20%/1100px}
-.said{color:#fff;background:radial-gradient(90% 120% at 82% 12%,#cc4a32,transparent 70%),radial-gradient(80% 110% at 0 100%,#a92f2a,transparent 65%),#c43f2e}
-.said .kind{border-color:#ffffff80}.said a,.said summary{text-decoration-color:#ffffffb3}
-.said .cta{background:#fff;color:var(--ink)}.said .cta:hover{background:var(--ink);color:#fff}.said :focus-visible{outline-color:#fff}
+.said{color:var(--ink);background:linear-gradient(#8bd2d566,#8bd2d566),#8bd2d5 url(/assets/world/water-aqua.webp) 30% 20%/1100px}
+.said .kind{border-color:#10141455}
+#testimonial{color:#fff;background:linear-gradient(#006a7fe0,#00738ad1),url(/assets/world/water-deep.webp) 40% 0/1300px}
+#testimonial .kind{border-color:#ffffff70}
 .jobs li,.jobs li:last-child{border-color:#10141455}
 .cta,.nav-links .nav-start{background:var(--deep)}.cta:hover,.nav-links .nav-start:hover{background:var(--coral)}
 .jobs a:hover{color:var(--ink);text-decoration-thickness:2px}
 .sand .link,.foam .link,.foam p a{text-decoration-color:var(--ink)}
-.link,main p a,button.link{text-decoration-color:var(--water)}.said a,.said summary,.said p a{text-decoration-color:#ffffffb3}
+.link,main p a,button.link{text-decoration-color:var(--water)}.said a,.said summary,.said p a{text-decoration-color:var(--ink)}#testimonial a,#testimonial summary{text-decoration-color:var(--aqua)}#testimonial :focus-visible{outline-color:#fff}
 .sheet.sea{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);gap:clamp(34px,6vw,110px);align-items:start;color:#fff;background:linear-gradient(#00738ad1,#006a7ff0 92%,#006a7f),url(/assets/world/water-deep.webp) 50% 0/1300px;position:relative;padding-bottom:clamp(90px,10vw,170px)}
 .sea>.stack a{text-decoration-color:var(--aqua)}
 .paper{background:#fff;color:var(--ink);padding:clamp(24px,3.4vw,52px) clamp(20px,3.4vw,52px) clamp(34px,4vw,60px);position:relative;filter:drop-shadow(0 26px 34px #00303c66)}
@@ -121,7 +122,7 @@ input,textarea,select{border-color:#5b7f87;background:#f6fcfc}
 .posters a:hover img,.posters a:focus-visible img{transform:translateY(-8px);box-shadow:0 2px 3px #0a4a5830,0 36px 54px #0a4a5866}
 .posters span{display:block;margin-top:18px}.posters a:hover span{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 .proof{display:grid;grid-template-columns:minmax(0,47fr) minmax(0,53fr);gap:clamp(28px,4.4vw,80px);align-items:center}
-.proof>img{height:100%;min-height:clamp(260px,34vw,520px);object-fit:cover;box-shadow:0 26px 50px #4a0f0a66}.said .proof blockquote{font-size:clamp(27px,3vw,50px)}
+.proof>img{height:100%;min-height:clamp(260px,34vw,520px);object-fit:cover;box-shadow:0 26px 50px #00303c80}.said .proof blockquote{font-size:clamp(27px,3vw,50px)}
 .snaps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,34px);align-items:center}.snaps img{box-shadow:0 22px 44px #0a5a6a40}
 .wide>div{grid-template-columns:minmax(0,42fr) minmax(0,58fr)}
 .scene.poster>img{object-fit:cover;object-position:50% 0;padding:0}
