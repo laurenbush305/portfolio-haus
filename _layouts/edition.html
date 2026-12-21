@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ site.image | default: page.image | absolute_url }}">
+<link rel="icon" href="/assets/images/favicon.svg">
+<link rel="stylesheet" href="/assets/css/edition.css">
+<script defer src="/assets/js/edition.js"></script>
+</head><body><div class="site"><a class="skip" href="#main">Skip to content</a>
+{% include nav.html %}
+<main id="main">{{ content }}</main>
+{% include footer.html %}
+</div></body></html>
