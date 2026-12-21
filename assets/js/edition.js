@@ -89,9 +89,14 @@ if(form){
  }
 }
 // If someone arrives on a link like /#contact, line it up again once fonts and pictures have settled.
-if(location.hash){
+// Smooth scrolling only switches on after that, so the two don't fight.
+{
  let moved=false
  ;['wheel','touchstart','keydown','pointerdown'].forEach(t=>addEventListener(t,()=>{moved=true},{once:true,passive:true}))
  const loaded=document.readyState==='complete'?Promise.resolve():new Promise(r=>addEventListener('load',r,{once:true}))
- Promise.all([loaded,document.fonts.ready]).then(()=>{if(!moved)document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'})})
+ Promise.all([loaded,document.fonts.ready]).then(()=>{
+   const spot=location.hash&&document.getElementById(location.hash.slice(1))
+   if(spot&&!moved)spot.scrollIntoView()
+   requestAnimationFrame(()=>document.documentElement.classList.add('smooth'))
+ })
 }
