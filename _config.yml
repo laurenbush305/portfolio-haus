@@ -28,4 +28,4 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/images/og-image.png
+      image: /assets/rebrand-20261219/out-of-office.webp
