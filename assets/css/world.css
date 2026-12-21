@@ -77,3 +77,7 @@ body{font-size:18px}.stack>*+*{margin-top:18px}
 .kind figcaption,.by{margin-top:14px;font-size:17px;line-height:1.45}.kind figcaption b,.by b{display:block}
 .said a,.said summary{text-decoration-color:var(--coral)}
 @media(max-width:700px){.kind{grid-template-columns:1fr;gap:34px;margin-top:34px;padding-top:34px}}
+
+/* pictures of real work */
+.made{margin-bottom:72px;align-items:start}.made .shot{aspect-ratio:1264/800;object-fit:cover;object-position:top}.made h2{font-size:clamp(25px,2.3vw,36px);margin:22px 0 10px}.made p{max-width:30em}
+.scene>img.laugh{object-position:50% 12%}
