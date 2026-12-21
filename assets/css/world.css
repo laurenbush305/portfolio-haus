@@ -221,3 +221,4 @@ h2{font-size:clamp(30px,3vw,46px)}.scene h1{font-size:clamp(36px,3.4vw,56px)}
 #reviews .lead blockquote{font-size:clamp(24px,2.2vw,36px)}
 @media(min-width:761px){.scene{grid-template-columns:minmax(0,47fr) minmax(0,53fr)}.scene.flip{grid-template-columns:minmax(0,53fr) minmax(0,47fr)}.scene>img{min-height:0;max-height:88vh}.wide>img{max-height:74vh}}
 @media(max-width:760px){.scene:not(.poster)>img{aspect-ratio:1/1}.wide>img{aspect-ratio:4/3}.proof>img{max-width:78%}.index a{padding:14px 0}}
+.turn{align-self:center}.turn h3{font:500 clamp(28px,2.6vw,40px)/1.1 var(--serif);letter-spacing:-.02em}
