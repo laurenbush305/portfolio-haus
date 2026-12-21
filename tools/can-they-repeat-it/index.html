@@ -1,46 +1,13 @@
 ---
-layout: default
+layout: edition
 title: Can They Repeat It?™ | Portfolio Haus
-description: A Portfolio Haus diagnostic for work that keeps getting re-explained. Ten questions. One sharper read on where the message is breaking.
-extra_css:
-  - /assets/css/tools.css
+description: Try ten free questions to see what people remember about your work and what to sharpen first.
 ---
+<section class="sheet said stack" id="top"><h1>Can They Repeat It?™</h1><p class="intro">You just left the meeting. How will the person who loved your idea explain it to the person who approves the budget?</p></section>
+<section class="sheet tool-body"><div class="container"><div class="tool-frame">
+<div class="tool-panel stack" id="ctri-intro"><h2>Pick one pitch.</h2><p>Think about a proposal, a program or your business. Answer ten questions and get a suggestion for what to fix first. Your answers stay here unless you choose to share them.</p><noscript>Turn on JavaScript to take the quiz or <a href="/#contact">ask for help</a>.</noscript>
+<button class="cta" id="ctri-start" type="button">Check my message</button></div>
 
-<div id="top"></div>
-
-<section class="tool-hero">
-  <div class="container">
-    <p class="eyebrow">Portfolio Haus Tools</p>
-    <h1>Can They <span class="nowrap">Repeat It?&trade;</span></h1>
-    <div class="haus-lines"><span></span><span></span></div>
-    <p class="tool-sub">Before you rewrite the deck, check the handoff.</p>
-    <p class="tool-promise">If your work only makes sense when you are in the room explaining it, the message is not ready to travel yet.</p>
-    <p class="hero-use">Ten questions &middot; <b>One sharper read</b> on where the message is breaking</p>
-  </div>
-</section>
-
-<section class="tool-body">
-  <div class="container">
-    <div class="tool-frame">
-
-      <!-- Intro -->
-      <div class="tool-panel" id="ctri-intro">
-        <p class="result-kicker" style="color:var(--coral);">Before You Start</p>
-        <h2 style="font-size:1.5rem;margin:0 0 12px;">The work may be strong. The handoff may not be.</h2>
-        <p style="color:var(--ink-soft);font-size:1rem;margin:0 0 10px;">Answer for one specific body of work: your organization, a program, an initiative, a proposal. This diagnostic reads pressure across the five places messages break in transit: the headline, the receipts, the audience, the timeline, and the handoff.</p>
-        <p style="color:var(--ink-soft);font-size:1rem;margin:0 0 18px;">At the end you get a Haus Signal reading, a named diagnosis, and the first thing to stabilize. Keep it, send it, or bring it to your next meeting.</p>
-        <ul class="signal-legend" aria-label="How to read the Haus Signal">
-          <li>Steady</li>
-          <li class="lg-mid">Strained</li>
-          <li class="lg-high">Running the show</li>
-        </ul>
-        <div class="meta-row"><span>Free</span><span>About 3 minutes</span><span>No signup</span><span>Nothing leaves this page unless you send it</span></div>
-        <div class="field"><label for="ctri-path">What are you answering for?</label><select id="ctri-path"><option value="institutions">An institution, organization, or program</option><option value="founders">An expert-led business / founder</option><option value="opportunity">A live proposal or funding opportunity</option><option value="unsure">Not sure yet</option></select></div>
-        <noscript><p>The diagnostic requires JavaScript. You can still <a href="{{ '/start/' | relative_url }}">start an inquiry</a>.</p></noscript>
-        <button class="btn btn-gold" id="ctri-start" type="button">Run the Diagnostic</button>
-      </div>
-
-      <!-- Quiz -->
       <div class="tool-panel" id="ctri-quiz" hidden>
         <div class="tool-progress">
           <span class="count" id="ctri-count">Question 1 of 10</span>
@@ -52,7 +19,7 @@ extra_css:
           <p class="quiz-note" id="ctri-note"></p>
           <div class="quiz-options" id="ctri-options" role="group" aria-labelledby="ctri-question"></div>
         </div>
-        <button class="quiz-back" id="ctri-back" type="button" hidden>&larr; Previous question</button>
+        <button class="quiz-back" id="ctri-back" type="button" hidden>Previous question</button>
       </div>
 
       <!-- Result -->
@@ -65,7 +32,7 @@ extra_css:
             <p class="result-plain" id="r-plain"></p>
             <p class="result-tagline" id="r-tagline"></p>
             <div class="signal-check on-navy" id="r-signal">
-              <p class="signal-label">Haus Signal</p>
+              <p class="signal-label">Your message check</p>
               <!-- rows injected -->
             </div>
           </div>
@@ -92,15 +59,15 @@ extra_css:
           </div>
 
           <div class="stabilize-callout rv">
-            <h3>Stabilize This First</h3>
+            <h3>Start here</h3>
             <p id="r-stabilize"></p>
           </div>
 
           <div class="result-next rv">
-            <h3>Recommended Portfolio Haus Next Step</h3>
+            <h3>Want help?</h3>
             <p class="offer-name" id="r-offer"></p>
             <p id="r-offerdesc"></p>
-            <a class="btn btn-gold" id="r-cta" href="#">Start the Conversation</a>
+            <a class="cta" id="r-cta" href="#">Start the Conversation</a>
           </div>
 
           <div class="quick-read rv" id="r-quick">
@@ -108,7 +75,7 @@ extra_css:
             <p class="qr-title" id="q-title"></p>
             <p class="qr-plain" id="q-plain"></p>
             <div class="qr-row"><span class="qr-label">The Risk</span><span class="qr-value" id="q-risk"></span></div>
-            <div class="qr-row"><span class="qr-label">Stabilize First</span><span class="qr-value" id="q-fix"></span></div>
+            <div class="qr-row"><span class="qr-label">Try first</span><span class="qr-value" id="q-fix"></span></div>
             <div class="qr-row"><span class="qr-label">Next Step</span><span class="qr-value" id="q-offer"></span></div>
             <div class="qr-foot">
               <span class="qr-brand">Can They Repeat It?&trade; &middot; portfolio.haus</span>
@@ -117,19 +84,19 @@ extra_css:
           </div>
 
           <div class="tool-actions">
-            <a class="btn-tool primary" id="r-email" href="#">Send Your Result to Portfolio Haus</a>
+            <a class="btn-tool primary" id="r-email" href="#">Open email draft with results</a>
             <button class="btn-tool" id="r-copy" type="button">Copy Result</button>
             <button class="btn-tool" id="r-download" type="button">Download as .txt</button>
           </div>
           <p class="action-confirm" id="r-confirm" role="status"></p>
 
           <div class="tool-restart">
-            <button type="button" id="ctri-restart">Run it again for different work &rarr;</button>
+            <button type="button" id="ctri-restart">Run it again for different work</button>
           </div>
         </div>
       </div>
 
-      <p class="tool-footnote">The diagnostic is free. The next step follows what it finds.</p>
+      <p class="tool-footnote"></p>
     </div>
   </div>
 </section>
@@ -161,7 +128,7 @@ extra_css:
         ["Which one-sentence version?", 3]
       ]},
     { dim: "receipts",
-      q: "When someone asks for proof the work works, you:",
+      q: "When someone asks what changed because of your work, you:",
       opts: [
         ["Send one link or one page. Done.", 0],
         ["Pull from a few decks and stitch something together.", 2],
@@ -426,16 +393,21 @@ extra_css:
     });
   }
 
+  function recommend(key) {
+    const topic = {headline:'content', receipts:'deck', audience:'strategy', deadline:'finish', handoff:'interim', ready:'deck'}[key];
+    const offer = {content:'Writing and campaigns',deck:'Decks and proposals',strategy:'Research and big decisions',finish:'Finishing a project',interim:'Covering for someone who’s out'}[topic];
+    return {offer,offerdesc:'Send me the draft and tell me who needs to say yes.',url:'/?help='+topic+'#contact',cta:'Ask about '+offer+''};
+  }
   function buildResultText(key, scores) {
-    var r = Object.assign({}, RESULTS[key], window.PortfolioHausRoute(document.getElementById("ctri-path").value, RESULTS[key].title));
+    var r = Object.assign({}, RESULTS[key], recommend(key));
     var lines = [];
-    lines.push("CAN THEY REPEAT IT?\u2122: A Portfolio Haus Diagnostic");
+    lines.push("CAN THEY REPEAT IT?\u2122: A Portfolio Haus message check");
     lines.push("portfolio.haus/tools/can-they-repeat-it/");
     lines.push("");
-    lines.push("DIAGNOSIS: " + r.title);
+    lines.push("RESULT: " + r.title);
     lines.push(r.plain + ".");
     lines.push("");
-    lines.push("HAUS SIGNAL (0 steady to 6 running the show)");
+    lines.push("YOUR MESSAGE CHECK (0 steady to 6 running the show)");
     DIMS.forEach(function (d) {
       lines.push("  " + DIM_LABELS[d] + ": " + scores[d] + " of 6 (" + stateFor(scores[d])[1] + ")");
     });
@@ -452,7 +424,7 @@ extra_css:
     lines.push("THE RISK");
     lines.push(r.risk);
     lines.push("");
-    lines.push("STABILIZE THIS FIRST");
+    lines.push("START HERE");
     lines.push(r.stabilize);
     lines.push("");
     lines.push("RECOMMENDED PORTFOLIO HAUS NEXT STEP");
@@ -465,7 +437,7 @@ extra_css:
   function showResult() {
     var scores = scoreDims();
     var key = chooseResult(scores);
-    var r = Object.assign({}, RESULTS[key], window.PortfolioHausRoute(document.getElementById("ctri-path").value, RESULTS[key].title));
+    var r = Object.assign({}, RESULTS[key], recommend(key));
 
     document.getElementById("r-title").textContent = r.title;
     document.getElementById("r-plain").textContent = r.plain;
@@ -577,17 +549,3 @@ extra_css:
 })();
 </script>
 
-<script>
-(function () {
-  "use strict";
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduce || !("IntersectionObserver" in window)) return;
-  document.documentElement.classList.add("ph-motion");
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add("revealed"); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
-  document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
-})();
-</script>
