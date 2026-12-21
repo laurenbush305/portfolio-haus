@@ -202,3 +202,4 @@ input,textarea,select{border-color:#10141499;background:#fff}
 .services .past:first-child{border-top:0}.services .get{font-size:18px;color:#3c4646}
 @media(max-width:760px){.index a{grid-template-columns:100%;gap:6px;padding:20px 0}.index b{font-size:38px}.nums dl{grid-template-columns:100%;gap:34px}.nums dt{font-size:64px}.nums dd{margin-top:8px;max-width:none}}
 @media(min-width:1001px) and (max-width:1279px){.deep p{max-width:17em;text-shadow:0 0 14px #0b3f66cc,0 0 3px #0b3f6699}.deep picture:after{background:radial-gradient(62% 84% at 8% 46%,#2a4788a6,#2a578f80 55%,transparent 100%)}}
+.nav-links a{white-space:nowrap}@media(min-width:1001px) and (max-width:1180px){.nav-links{gap:16px;font-size:16px}}
