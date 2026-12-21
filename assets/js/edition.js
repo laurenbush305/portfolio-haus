@@ -6,7 +6,7 @@ document.querySelector('.nav-links').onclick=()=>menu(false)
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){menu(false);toggle.focus()}})
 const form=document.querySelector('#inquiry')
 if(form){
- const labels={"general":"Not sure yet","finish":"The Finish Line","interim":"Project & fractional support","strategy":"Strategy & research","website":"Websites & branding","content":"Communications & content","deck":"Presentations & proposals","session":"Facilitation","course":"Course updates","kit":"If I’m Out updates"}
+ const labels={"general":"Not sure yet","finish":"Finish a project","interim":"Fill in for someone","strategy":"Research or a big decision","website":"A website or brand","content":"Writing or a campaign","deck":"A deck or proposal","session":"Host something","course":"Classes","kit":"The out of office kit"}
  const field=id=>document.getElementById(id)
  const {kind,website,note,email}=form.elements
  const draft=field('draft'), message=field('message'),result=field('result')
@@ -21,7 +21,7 @@ if(form){
    website.setCustomValidity('')
    note.setCustomValidity('')
    website.disabled=field('siteField').hidden=kind.value!=='website'
-   field('prompt').textContent=({course:'Topic you’d like to practice (optional)',kit:'Anything we should know? (optional)',session:'Who’s coming, when and what should happen in the room?',interim:'What needs covering, and for how long?',website:'What feels off about your site?',finish:'What needs finishing, and by when?'})[kind.value]||'What’s happening, and when?'
+   field('prompt').textContent=({course:'What do you want to get better at? (optional)',kit:'Anything we should know? (optional)',session:'Who’s coming, and when is it?',interim:'Who’s out, and for how long?',website:'What’s bugging you about your site?',finish:'What is it, and when is it due?'})[kind.value]||'What’s going on, and when do you need it?'
    note.required=!['course','kit'].includes(kind.value)
  }
  form.hidden=false
@@ -45,7 +45,7 @@ if(form){
    checkNote()
    if(!form.reportValidity())return
    const subject=labels[kind.value]
-   const body=['Hi Portfolio Haus,','',subject,website.disabled?'':website.value,note.value.trim(),'','Reply to '+email.value].join('\n').replace(/\n{3,}/g,'\n\n')
+   const body=['Hi Lauren,','',subject,website.disabled?'':website.value,note.value.trim(),'','Reply to '+email.value].join('\n').replace(/\n{3,}/g,'\n\n')
    message.value=body
    field('mail').href='mailto:biz.portfoliohaus@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)
    draft.hidden=false

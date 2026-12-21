@@ -3,10 +3,10 @@ layout: edition
 title: Can They Repeat It?™ | Portfolio Haus
 description: Try ten free questions to see what people remember about your work and what to sharpen first.
 ---
-<section class="sheet aqua stack" id="top"><span class="k">Free message check · 3 minutes · No sign-up</span><h1>Can They Repeat It?™</h1><p class="intro">You just left the meeting. How will the person who loved your idea explain it to the person who approves the budget?</p></section>
+<section class="sheet said stack" id="top"><h1>Can They Repeat It?™</h1><p class="intro">You just left the meeting. How will the person who loved your idea explain it to the person who approves the budget?</p></section>
 <section class="sheet tool-body"><div class="container"><div class="tool-frame">
 <div class="tool-panel stack" id="ctri-intro"><h2>Pick one pitch.</h2><p>Think about a proposal, a program or your business. Answer ten questions and get a suggestion for what to fix first. Your answers stay here unless you choose to share them.</p><noscript>Turn on JavaScript to take the quiz or <a href="/#contact">ask for help</a>.</noscript>
-<button class="cta" id="ctri-start" type="button">Check my message →</button></div>
+<button class="cta" id="ctri-start" type="button">Check my message</button></div>
 
       <div class="tool-panel" id="ctri-quiz" hidden>
         <div class="tool-progress">
@@ -19,7 +19,7 @@ description: Try ten free questions to see what people remember about your work 
           <p class="quiz-note" id="ctri-note"></p>
           <div class="quiz-options" id="ctri-options" role="group" aria-labelledby="ctri-question"></div>
         </div>
-        <button class="quiz-back" id="ctri-back" type="button" hidden>&larr; Previous question</button>
+        <button class="quiz-back" id="ctri-back" type="button" hidden>Previous question</button>
       </div>
 
       <!-- Result -->
@@ -91,7 +91,7 @@ description: Try ten free questions to see what people remember about your work 
           <p class="action-confirm" id="r-confirm" role="status"></p>
 
           <div class="tool-restart">
-            <button type="button" id="ctri-restart">Run it again for different work &rarr;</button>
+            <button type="button" id="ctri-restart">Run it again for different work</button>
           </div>
         </div>
       </div>
@@ -395,8 +395,8 @@ description: Try ten free questions to see what people remember about your work 
 
   function recommend(key) {
     const topic = {headline:'content', receipts:'deck', audience:'strategy', deadline:'finish', handoff:'interim', ready:'deck'}[key];
-    const offer = {content:'Communications & Content',deck:'Presentations & Proposals',strategy:'Strategy & Research',finish:'The Finish Line',interim:'Project & Fractional Support'}[topic];
-    return {offer,offerdesc:'Show us the draft and tell us who needs to act on it.',url:'/?help='+topic+'#contact',cta:'Ask about '+offer+' ↗'};
+    const offer = {content:'Writing and campaigns',deck:'Decks and proposals',strategy:'Research and big decisions',finish:'Finishing a project',interim:'Covering for someone who’s out'}[topic];
+    return {offer,offerdesc:'Send me the draft and tell me who needs to say yes.',url:'/?help='+topic+'#contact',cta:'Ask about '+offer+''};
   }
   function buildResultText(key, scores) {
     var r = Object.assign({}, RESULTS[key], recommend(key));
