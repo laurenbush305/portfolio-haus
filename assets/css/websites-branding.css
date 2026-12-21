@@ -62,3 +62,9 @@
 .wb .ba{grid-template-columns:1fr}
 .wb .wins{grid-template-columns:1fr}
 }
+
+/* Cohesion pass Dec 20: restrained copy, unified system */
+.wb .congrats{display:block;color:#159b99;font-style:italic}
+.wb .reassure{font-weight:600;color:#52636a}
+.wb .process{background:#e7fbfc}
+@media(max-width:900px){.wb .hero{display:flex;flex-direction:column}.wb .copy{order:-1;padding-top:34px}.wb .art img{height:auto;max-height:52svh}}
