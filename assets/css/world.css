@@ -178,4 +178,4 @@ body{background:#fdfefd}
 .hib:after{content:"";position:absolute;right:clamp(16px,3vw,54px);bottom:clamp(16px,3vw,50px);width:clamp(96px,11vw,190px);aspect-ratio:1.42;background:url(/assets/world/hibiscus.webp) center/contain no-repeat;transform:rotate(-12deg);filter:drop-shadow(-8px 16px 8px #0a4a5840);pointer-events:none}
 @media(max-width:760px){.hib.stack{padding-bottom:128px}}
 @media(max-width:760px){.phone{display:none}}
-@media(min-width:1001px){.deep picture:after{content:"";position:absolute;inset:0;background:radial-gradient(62% 78% at 6% 34%,#7a1c6c8c,#5a2c7a4d 55%,transparent 100%)}}
+@media(min-width:1001px){.deep picture:after{content:"";position:absolute;inset:0;background:radial-gradient(62% 78% at 6% 34%,#c0106e94,#a8207852 55%,transparent 100%)}}
