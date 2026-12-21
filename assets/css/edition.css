@@ -78,7 +78,7 @@ form>*+*{margin-top:16px}textarea{resize:vertical}button.link{background:none;bo
 .room{grid-template-columns:54fr 46fr;align-items:center;gap:0;border-top:1px solid}
 .room .sheet{border:0}.roles{grid-template-columns:1fr 1fr;list-style:none;padding:0;gap:14px}
 .roles li{border-top:1px solid;padding:12px 0;font-weight:600}
-#testimonial blockquote{max-width:24ch;font-size:clamp(26px,4.2vw,70px);line-height:1.18}
+#testimonial blockquote{max-width:32ch;font-size:clamp(25px,3.3vw,56px);line-height:1.2}
 #testimonial details p{font-size:17px}
 .tool-frame{max-width:830px;margin:auto}.tool-frame button,.btn-tool{cursor:pointer;padding:13px 17px;font-weight:600;border:1px solid #111}
 .tool-frame button:not(.cta),.btn-tool{background:white;color:#111}
@@ -101,14 +101,6 @@ form>*+*{margin-top:16px}textarea{resize:vertical}button.link{background:none;bo
  .ledger{gap:26px}.roles{grid-template-columns:1fr;gap:0}
  .tool-panel,.quiz-options,.tool-panel>*{min-width:0}
 }
-@media(min-width:761px){
- .room{grid-template-columns:1fr}
- .room>img{width:100%;height:clamp(420px,52vw,890px);object-fit:cover;object-position:50% 45%}
- .room .sheet{display:grid;grid-template-columns:1fr 1fr;column-gap:5vw;align-items:center}
- .room .k,.room .roles{grid-column:1/-1}
- .room .roles{grid-template-columns:repeat(4,1fr)}
- .room .cta{justify-self:start}
-}
 .shelf .stack{flex:1;display:flex;flex-direction:column;align-items:flex-start}
 .shelf .stack>small{align-self:stretch}
 .shelf .stack>p:first-of-type{min-height:4.6em}
@@ -119,3 +111,7 @@ form>*+*{margin-top:16px}textarea{resize:vertical}button.link{background:none;bo
 #top.hero .shortcuts a:hover{border-color:#ff2d6f}
 @media(max-width:760px){#top.hero .shortcuts a{min-height:44px;font-size:clamp(13px,3.8vw,17px)}}
 .made{grid-template-columns:1fr;gap:0;width:min(100%,520px);margin:0}.made li{font:500 clamp(24px,2.6vw,40px)/1.3 var(--serif);letter-spacing:-.04em}
+.behind{display:grid;grid-template-columns:54fr 46fr;gap:6vw;align-items:center}.behind #work{border-top:1px solid;padding-top:28px;margin-top:34px}
+.nums strong{display:block;font:500 clamp(44px,5vw,84px)/1.1 var(--serif);letter-spacing:-.06em}.nums li{font-weight:400}
+@media(max-width:760px){.behind{grid-template-columns:100%;gap:28px}.behind>img{order:-1;width:calc(100% + 2 * var(--pad));margin-inline:calc(-1 * var(--pad));margin-top:-38px}.nums{grid-template-columns:1fr 1fr;gap:14px}.nums strong{font-size:15vw}.hero .k{display:block;font-size:12px}}
+@media(max-width:1080px){#top .k{letter-spacing:.03em;font-size:12px;white-space:nowrap}}
