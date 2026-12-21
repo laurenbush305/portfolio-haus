@@ -6,7 +6,7 @@ document.querySelector('.nav-links').onclick=()=>menu(false)
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){menu(false);toggle.focus()}})
 const form=document.querySelector('#inquiry')
 if(form){
- const labels={"general":"Not sure yet","finish":"Finish a project","interim":"Fill in for someone","strategy":"Research or a big decision","website":"A website or brand","content":"Writing or a campaign","deck":"A deck or proposal","session":"Host something","course":"Classes","kit":"The out of office kit"}
+ const labels={"general":"Not sure yet","finish":"Finish a project","interim":"Fill in for someone","strategy":"Research or a big decision","website":"A website or brand","content":"Writing or a campaign","deck":"A deck or proposal","session":"Host something","course":"Classes","kit":"The out of office kit","planner":"The Another Brain planner"}
  const field=id=>document.getElementById(id)
  const {kind,website,note,email}=form.elements
  const draft=field('draft'), message=field('message'),result=field('result')
@@ -26,8 +26,8 @@ if(form){
    website.setCustomValidity('')
    note.setCustomValidity('')
    website.disabled=field('siteField').hidden=kind.value!=='website'
-   field('prompt').textContent=({course:'What do you want to get better at? (optional)',kit:'Anything we should know? (optional)',session:'Who’s coming, and when is it?',interim:'Who’s out, and for how long?',website:'What’s bugging you about your site?',finish:'What is it, and when is it due?'})[kind.value]||'What’s going on, and when do you need it?'
-   note.required=!['course','kit'].includes(kind.value)
+   field('prompt').textContent=({course:'What do you want to get better at? (optional)',kit:'Anything we should know? (optional)',planner:'What do you keep not finishing? (optional)',session:'Who’s coming, and when is it?',interim:'Who’s out, and for how long?',website:'What’s bugging you about your site?',finish:'What is it, and when is it due?'})[kind.value]||'What’s going on, and when do you need it?'
+   note.required=!['course','kit','planner'].includes(kind.value)
  }
  form.hidden=false
  refresh()

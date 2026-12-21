@@ -1,7 +1,7 @@
 @font-face{font-family:Instrument;src:url('/assets/rebrand-20261219/instrument-regular.ttf') format('truetype');font-weight:400;font-display:swap}
 @font-face{font-family:Instrument;src:url('/assets/rebrand-20261219/instrument-semibold.ttf') format('truetype');font-weight:600;font-display:swap}
 @font-face{font-family:Besley;src:url('/assets/rebrand-20261219/besley-medium.ttf') format('truetype');font-weight:500;font-display:swap}
-:root{--ink:#101414;--water:#00839f;--aqua:#4fc7d3;--sunset:#fbd5c5;--coral:#c92e48;--pad:clamp(22px,5vw,84px);--serif:Besley,Georgia,serif;--sans:Instrument,Arial,sans-serif}
+:root{--ink:#101414;--water:#00839f;--aqua:#85ced1;--deep:#006a7f;--sunset:#fbd5c5;--coral:#c92e48;--pad:clamp(22px,5vw,84px);--serif:Besley,Georgia,serif;--sans:Instrument,Arial,sans-serif}
 *{box-sizing:border-box}[hidden]{display:none!important}
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:400 19px/1.55 var(--sans)}
@@ -83,3 +83,30 @@ body{font-size:18px}.stack>*+*{margin-top:18px}
 .scene>img.laugh{object-position:50% 12%}
 .sent{font-size:1.35rem;outline:none;overflow-wrap:anywhere}
 #send:disabled{opacity:.7}
+
+/* Aqua Splash leads. Words sit in the water, not on blank white. */
+body{background:#eef9f9}
+.site-nav{background:#fff}
+.scene,.wide,.sheet{background:linear-gradient(#ebf9f959,#ebf9f959),#e9f8f8 url(/assets/world/water-light.webp) 50% 0/1100px}
+.scene.foam>img{object-fit:contain;padding:3vw 0}
+.sand,.scene.foam{background:linear-gradient(#8bd2d566,#8bd2d566),#8bd2d5 url(/assets/world/water-aqua.webp) 30% 20%/1100px}
+.said{background:var(--sunset)}
+.jobs li,.jobs li:last-child{border-color:#10141455}
+.cta,.nav-links .nav-start{background:var(--deep)}.cta:hover,.nav-links .nav-start:hover{background:var(--coral)}
+.jobs a:hover{color:var(--ink);text-decoration-thickness:2px}
+.sand .link,.foam .link,.foam p a{text-decoration-color:var(--ink)}
+.link,main p a,button.link{text-decoration-color:var(--water)}.said a,.said summary{text-decoration-color:var(--coral)}
+.sheet.sea{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);gap:clamp(34px,6vw,110px);align-items:start;color:#fff;background:linear-gradient(#00738ad1,#006a7ff0 92%,#006a7f),url(/assets/world/water-deep.webp) 50% 0/1300px;position:relative;padding-bottom:clamp(90px,10vw,170px)}
+.sea>.stack a{text-decoration-color:var(--aqua)}
+.paper{background:#fff;color:var(--ink);padding:clamp(24px,3.4vw,52px) clamp(20px,3.4vw,52px) clamp(34px,4vw,60px);position:relative;filter:drop-shadow(0 26px 34px #00303c66)}
+.paper:after{content:"";position:absolute;inset:auto 0 -13px;height:14px;background:linear-gradient(135deg,#fff 50%,transparent 50%) 0 0/20px 14px,linear-gradient(225deg,#fff 50%,transparent 50%) 0 0/20px 14px}
+.paper .link{text-decoration-color:var(--water)}
+input,textarea,select{border-color:#5b7f87;background:#f6fcfc}
+.shot{border:0;box-shadow:0 18px 40px #0a5a6a33}
+.snap{box-shadow:0 22px 44px #0a5a6a40}
+.site-footer{background:var(--deep)}.site-footer a{text-decoration-color:var(--aqua)}
+/* loose pages */
+.drift{position:relative}.drift:before,.sea:before{content:"";position:absolute;width:clamp(74px,11vw,170px);aspect-ratio:1.4;background:url(/assets/world/page-1.webp) center/contain no-repeat;right:6vw;top:-46px;filter:drop-shadow(0 16px 16px #0a4a5840);pointer-events:none}
+.sea:before{background-image:url(/assets/world/page-2.webp);left:var(--pad);right:auto;top:auto;bottom:70px;width:clamp(90px,14vw,220px)}
+@media(max-width:1000px){.deep{background:#e9f8f8 url(/assets/world/water-light.webp) 50% 0/900px}.deep .cta{background:var(--deep)}}
+@media(max-width:860px){.sheet.sea{grid-template-columns:minmax(0,1fr)}.sea:before{display:none}.drift:before{top:-30px}}
