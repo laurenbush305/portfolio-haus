@@ -35,7 +35,7 @@ body{background:var(--ph-white);color:var(--ph-black)}
 .page-header .eyebrow,.tool-hero .eyebrow,.hero .eyebrow{color:var(--ph-aqua-electric)}
 
 /* Nav + footer: crisp black structure, aqua/pink signals */
-.site-nav{background:var(--ph-white);color:var(--ph-black);border-bottom:3px solid var(--ph-black)}
+.site-nav{background:var(--ph-white);color:var(--ph-black);border-bottom:1px solid var(--ph-black)}
 .nav-links a{color:var(--ph-black)}
 .nav-links a:hover,.nav-links a[aria-current=page]{color:var(--ph-black);text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--ph-pink);text-decoration-thickness:3px}
 .nav-links .nav-start{background:var(--ph-black);color:var(--ph-white);box-shadow:5px 5px 0 var(--ph-pink)}
