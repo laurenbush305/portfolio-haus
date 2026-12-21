@@ -32,3 +32,33 @@
 .wb .draft{background:#e7fbfc;padding:18px;white-space:pre-wrap}.wb .draft[hidden]{display:none}
 .wb .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px}.wb .copy-btn{background:#fff;color:var(--wb-ink);border:1px solid var(--wb-ink);padding:14px 18px;font-weight:600;cursor:pointer}
 @media(max-width:900px){.wb .hero,.wb .relief,.wb .grid,.wb .caps,.wb .split,.wb .casegrid,.wb .inquiry{grid-template-columns:1fr}.wb .art img{width:100%;height:auto}.wb .cap:nth-child(even){padding-left:0;border-left:0}.wb .section{padding:56px var(--wb-pad)}}
+
+/* 9.5 pass Dec 20: mobile-first hero, visual deliverables, before/after proof */
+.wb .sig{display:grid;gap:4px;margin:0}.wb .sig span{color:#52636a}
+.wb .ctarow{display:flex;gap:14px;flex-wrap:wrap;margin:0}.wb .ghost{display:inline-flex;align-items:center;padding:15px 18px;font-weight:600;border:1px solid var(--wb-ink);text-decoration:none;background:#fff}
+.wb .deliver .sub{font-size:20px;max-width:52ch}
+.wb .cap{display:grid;grid-template-columns:180px 1fr;gap:26px;align-items:start}
+.wb .cap img{aspect-ratio:4/5;border:1px solid var(--wb-ink)}
+.wb .cap ul{margin:10px 0 0;padding-left:20px;display:grid;gap:6px}
+.wb .note{margin-top:24px}
+.wb .caselead{font-size:20px;max-width:62ch;margin-top:18px}
+.wb .ba{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.wb .ba figure{margin:0;background:#fff;color:var(--wb-ink);padding:14px}
+.wb .ba img{aspect-ratio:9/11;object-fit:cover;object-position:top}
+.wb .ba figcaption{padding-top:12px}
+.wb .wins{display:grid;grid-template-columns:1fr 1fr;gap:12px 36px;margin:32px 0 0;padding:0;list-style:none}
+.wb .wins li{border-top:1px solid #3a3a44;padding-top:12px}
+@media(max-width:900px){
+.wb .crumb{padding:12px var(--wb-pad)}
+.wb .hero{display:flex;flex-direction:column}
+.wb .art{order:-1}
+.wb .art img{height:44svh;min-height:300px;width:100%;object-fit:cover;object-position:top}
+.wb .art figcaption{padding:10px 16px}
+.wb .copy{padding:26px var(--wb-pad) 40px;gap:16px}
+.wb h1{font-size:clamp(36px,10.5vw,46px);line-height:1.04}
+.wb .lead{font-size:18px}
+.wb .cap{grid-template-columns:110px 1fr;gap:18px;padding:26px 0}
+.wb .cap h3{font-size:26px}
+.wb .ba{grid-template-columns:1fr}
+.wb .wins{grid-template-columns:1fr}
+}
