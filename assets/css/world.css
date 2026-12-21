@@ -69,3 +69,4 @@ body{font-size:18px}.stack>*+*{margin-top:18px}
 .signal-row{border-top:1px solid;padding-block:6px}.tool-actions{justify-content:start}
  .tool-panel,.quiz-options,.tool-panel>*{min-width:0}
 .past h2{font-size:clamp(28px,2.7vw,42px)}.past p{font-size:clamp(19px,1.5vw,23px)}
+.scene h1{font-size:clamp(38px,3.9vw,66px)}@media(max-width:760px){.scene h1{font-size:min(10vw,46px)}}

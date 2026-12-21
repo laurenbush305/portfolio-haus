@@ -3,7 +3,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ page.title | escape }}</title>
 <meta name="description" content="{{ page.description | escape }}">
-<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if page.noindex %}<meta name="robots" content="noindex,follow">
+{% endif %}<link rel="canonical" href="{{ page.url | absolute_url }}">
 {% assign share = page.share | default: 'home' | prepend: '/assets/share/' | append: '.jpg' | absolute_url %}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Portfolio Haus">
