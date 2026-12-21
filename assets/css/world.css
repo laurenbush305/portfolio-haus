@@ -187,3 +187,4 @@ body{background:#fdfefd}
 input,textarea,select{border-color:#10141499;background:#fff}
 .deep h1{text-shadow:0 2px 34px #0b4f7a80}.deep p{text-shadow:0 0 16px #0b4f7a99}
 @media(max-width:1000px){.deep h1,.deep p{text-shadow:none}.deep .cta{background:var(--ink)}}
+@media(min-width:1001px){.deep picture:after{content:"";position:absolute;inset:0;background:radial-gradient(58% 80% at 8% 42%,#2f4f9480,#2f5f9c5c 50%,transparent 100%)}}
