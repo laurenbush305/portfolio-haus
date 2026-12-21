@@ -121,3 +121,8 @@ figure:first-child .mini b{font-size:4.4cqw}
 .shelf .stack>small{align-self:stretch}
 .shelf .stack>p:first-of-type{min-height:4.6em}
 @media(max-width:760px){.shelf .stack>p:first-of-type{min-height:0}}
+
+#top.hero .shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 4%;background:white;border:0;padding:0;max-width:490px}
+#top.hero .shortcuts a{display:flex;align-items:center;min-height:48px;padding:8px 0;border-top:3px solid #12e2e7;font-size:clamp(14px,1.2vw,19px);line-height:1.2}
+#top.hero .shortcuts a:hover{border-color:#ff2d6f}
+@media(max-width:760px){#top.hero .shortcuts a{min-height:44px;font-size:clamp(13px,3.8vw,17px)}}
