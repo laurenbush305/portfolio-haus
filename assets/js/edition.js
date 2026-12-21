@@ -6,14 +6,14 @@ document.querySelector('.nav-links').onclick=()=>menu(false)
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){menu(false);toggle.focus()}})
 const form=document.querySelector('#inquiry')
 if(form){
- const labels={"general":"Not sure yet","finish":"Finish a project","interim":"Fill in for someone","strategy":"Research or a big decision","website":"A website or brand","content":"Writing or a campaign","deck":"A deck or proposal","session":"Host something","course":"Classes","kit":"The out of office kit","planner":"The Another Brain planner"}
+ const labels={"general":"Not sure yet","finish":"Something to finish","interim":"Project or fractional support","strategy":"Strategy or research","website":"A website or brand","content":"Communications or content","deck":"A presentation or proposal","session":"A workshop, panel or event","course":"Classes","kit":"The out of office kit","planner":"The planner"}
  const field=id=>document.getElementById(id)
  const {kind,website,note,email}=form.elements
  const draft=field('draft'), message=field('message'),result=field('result')
  // Paste the Web3Forms access key into data-key on the form to send straight from the page.
  // With no key, or if sending fails, the visitor gets the ready-to-send email instead.
  const key=form.dataset.key, send=field('send'), sent=field('sent')
- if(key)send.textContent='Send it to me'
+ if(key)send.textContent='Send it'
  const topic=new URLSearchParams(location.search).get('help')
  if(Object.hasOwn(labels,topic)){
    if(!Array.from(kind.options).some(o=>o.value===topic))kind.add(new Option(labels[topic],topic))
@@ -26,7 +26,7 @@ if(form){
    website.setCustomValidity('')
    note.setCustomValidity('')
    website.disabled=field('siteField').hidden=kind.value!=='website'
-   field('prompt').textContent=({course:'What do you want to get better at? (optional)',kit:'Anything we should know? (optional)',planner:'What do you keep not finishing? (optional)',session:'Who’s coming, and when is it?',interim:'Who’s out, and for how long?',website:'What’s bugging you about your site?',finish:'What is it, and when is it due?'})[kind.value]||'What’s going on, and when do you need it?'
+   field('prompt').textContent=({course:'What do you want to get better at? (optional)',kit:'Anything we should know? (optional)',planner:'What do you keep not finishing? (optional)',session:'Who’s coming, and when is it?',interim:'What do you need covered, and for how long?',website:'What’s bugging you about your site?',finish:'What is it, and when is it due?'})[kind.value]||'What’s going on, and when do you need it?'
    note.required=!['course','kit','planner'].includes(kind.value)
  }
  form.hidden=false
@@ -67,13 +67,13 @@ if(form){
        done.className='sent'
        done.tabIndex=-1
        done.setAttribute('role','status')
-       done.textContent='Got it. I’ll write you back at '+email.value+' within two business days.'
+       done.textContent='Got it. We’ll write back to '+email.value+' within two business days.'
        form.replaceWith(done)
        done.focus()
        return
      }catch{
        send.textContent='Try again'
-       sent.textContent='That didn’t go through, and that’s on my end. Try again, or send it from your own email. I wrote it out for you.'
+       sent.textContent='That didn’t go through, and that’s on our end. Try again, or send it from your own email. It’s written out for you below.'
        sent.hidden=false
      }finally{
        clearTimeout(timer)

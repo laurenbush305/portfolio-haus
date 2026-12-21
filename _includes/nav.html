@@ -3,7 +3,7 @@
   <a class="brand" href="{{ '/' | relative_url }}" aria-label="Portfolio Haus home"><img class="brand-mark" src="{{ '/assets/rebrand-20261219/wordmark-z18.svg' | relative_url }}" alt="Portfolio Haus" width="230" height="35"></a>
   <button class="nav-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
   <ul class="nav-links" id="main-navigation">
-   {% assign routes = '/#consulting|Get help,/#facilitation|Hosting,/#courses|Classes,/#tools|Tools,/work/|My work,/about/|About me,/#contact|Talk to me' | split: ',' %}
+   {% assign routes = '/consulting/|Consulting,/#courses|Courses,/tools/|Digital products,/#facilitation|Facilitation,/work/|Work,/about/|About,/#contact|Contact' | split: ',' %}
    {% for item in routes %}{% assign pair = item | split: '|' %}<li><a {% if pair[0] == '/#contact' %}class="nav-start" {% endif %}href="{{ pair[0] | relative_url }}"{% if page.url == pair[0] %} aria-current="page"{% endif %}>{{ pair[1] }}</a></li>{% endfor %}
   </ul>
  </div>
