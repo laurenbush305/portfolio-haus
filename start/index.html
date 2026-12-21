@@ -1,1 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact Portfolio Haus</title><link rel="canonical" href="https://portfolio.haus/#contact"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=/#contact"></head><body><p><a href="/#contact">Start an inquiry with Portfolio Haus</a> or <a href="mailto:biz.portfoliohaus@gmail.com">email us</a>.</p></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact Portfolio Haus</title><link rel="canonical" href="https://portfolio.haus/#contact"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=/#contact"><script>
+(function(){
+ var q=new URLSearchParams(location.search),topics=['general','finish','interim','strategy','website','content','deck','session','course','kit'];
+ var legacy={founders:'content',institutions:'general',opportunity:'finish',unsure:'general'};
+ var h=q.get('help'),p=q.get('path');
+ var t=topics.indexOf(h)>-1?h:(Object.prototype.hasOwnProperty.call(legacy,p)?legacy[p]:'');
+ if(t)location.replace('/?help='+t+'#contact');
+})();
+</script></head><body><p><a href="/#contact">Start an inquiry with Portfolio Haus</a> or <a href="mailto:biz.portfoliohaus@gmail.com">email us</a>.</p></body></html>
