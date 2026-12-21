@@ -70,3 +70,10 @@ body{font-size:18px}.stack>*+*{margin-top:18px}
  .tool-panel,.quiz-options,.tool-panel>*{min-width:0}
 .past h2{font-size:clamp(28px,2.7vw,42px)}.past p{font-size:clamp(19px,1.5vw,23px)}
 .scene h1{font-size:clamp(38px,3.9vw,66px)}@media(max-width:760px){.scene h1{font-size:min(10vw,46px)}}
+
+/* Reviews from people Lauren has worked with */
+.kind{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,80px);margin-top:20px}
+.said .kind blockquote{font-size:clamp(20px,1.7vw,27px);line-height:1.32;letter-spacing:-.01em;text-wrap:pretty}
+.kind figcaption{margin-top:12px;font-size:16px;line-height:1.45}.kind figcaption b{display:block}
+.src{font-size:16px}
+@media(max-width:700px){.kind{grid-template-columns:1fr}}
