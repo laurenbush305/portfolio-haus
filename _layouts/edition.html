@@ -4,7 +4,20 @@
 <title>{{ page.title | escape }}</title>
 <meta name="description" content="{{ page.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-<meta property="og:image" content="{{ site.image | default: page.image | absolute_url }}">
+{% assign share = page.share | default: 'home' | prepend: '/assets/share/' | append: '.jpg' | absolute_url %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Portfolio Haus">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:image" content="{{ share }}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page.share_alt | default: 'Portfolio Haus. Another brain. Another set of hands.' | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.title | escape }}">
+<meta name="twitter:description" content="{{ page.description | escape }}">
+<meta name="twitter:image" content="{{ share }}">
 <link rel="icon" href="/assets/images/favicon.svg">
 <link rel="stylesheet" href="/assets/css/edition.css">
 <script defer src="/assets/js/edition.js"></script>

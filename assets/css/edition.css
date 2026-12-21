@@ -61,3 +61,63 @@ figure:first-child .mini b{font-size:4.4cqw}
 @media(min-width:761px){.hero:not(.web){grid-template-columns:49% 51%}.hero:not(.web) h1{font-size:min(5.15vw,88px)}}
 @media(max-width:390px){.web .cta{font-size:14px}.hero h1{font-size:10.8vw}.web h1{font-size:8.75vw}}
 @media(min-width:1081px) and (max-width:1199px){.nav-links{gap:15px}}
+/* Campaign spreads and type-led evidence */
+#top.hero:not(.web){grid-template-columns:44% 56%;align-items:start}
+#top.hero>div{padding-top:clamp(62px,10vw,155px)}
+#top.hero h1{font-size:min(4.88vw,83px)}
+#top.hero p{max-width:29ch}
+#top.hero>img,.web>img{align-self:start}
+.identity{max-width:92%;padding-block:30px}
+.swatch{height:65px;background:linear-gradient(to right,#12e2e7 25%,white 25% 50%,#111 50% 75%,#ff2d6f 75%)}
+.ledger,.shelf,.room,.roles,.metrics{display:grid;gap:3vw}
+.ledger{grid-template-columns:40fr 60fr;align-items:end}
+.ledger h2{font-size:clamp(28px,3vw,48px);margin:15px 0}
+.ledger>div:last-child{justify-self:center}
+.metrics{grid-auto-flow:column;grid-auto-columns:1fr}
+.metrics strong,.ledger strong{display:block;font:500 min(8.5vw,140px)/1.22 var(--serif);letter-spacing:-.07em}
+#healthcare strong{font-size:min(13vw,180px)}
+.ink{background:#0b0b10;color:white}.ink strong,.ink .k{color:#a4f1f3}
+.shelf{grid-template-columns:1fr 1fr;gap:0}
+.shelf section{padding-inline:3vw;display:flex;flex-direction:column}
+.shelf img{margin-bottom:28px;aspect-ratio:4/5;object-fit:contain}
+.shelf small{display:block;font-weight:600;border-top:1px solid;padding-top:14px}
+.shelf h2{font-size:clamp(31px,3.3vw,52px)}.shelf br{display:none}
+.room{grid-template-columns:54fr 46fr;align-items:center;gap:0;border-top:1px solid}
+.room .sheet{border:0}.roles{grid-template-columns:1fr 1fr;list-style:none;padding:0;gap:14px}
+.roles li{border-top:1px solid;padding:12px 0;font-weight:600}
+#testimonial blockquote{max-width:24ch;font-size:clamp(26px,4.2vw,70px);line-height:1.18}
+#testimonial details p{font-size:17px}
+.tool-frame{max-width:830px;margin:auto}.tool-frame button,.btn-tool{cursor:pointer;padding:13px 17px;font-weight:600;border:1px solid #111}
+.tool-frame button:not(.cta),.btn-tool{background:white;color:#111}
+.tool-frame button:hover,.tool-frame .quiz-option.selected,.btn-tool:hover{background:#a4f1f3;color:#111}
+.quiz-options,.tool-frame .tool-panel:not([hidden]),.quick-read,.result-badge,.result-grid,.result-next{display:grid;gap:18px}
+.quiz-option{text-align:left}.quiz-question,.result-section h3,.tool-frame h3{font:500 clamp(23px,2.2vw,32px)/1.3 var(--serif)}
+.result-wrap:not(.active){display:none}.quiz-dim,.signal-label,.qr-label,.offer-name{font-weight:600}
+.result-badge,.quick-read{padding:5%;background:#e7fbfc}.signal-row,.qr-row,.qr-foot,.tool-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.signal-row{border-top:1px solid;padding-block:6px}.tool-actions{justify-content:start}
+@media(max-width:760px){
+ #top.hero,.shelf,.room,.ledger{grid-template-columns:100%}
+ #top.hero>div{padding:18px var(--pad) 24px}
+ #top.hero h1{font-size:min(10.1vw,50px);line-height:1.04}
+ #top.hero p{max-width:none;font-size:16px}
+ #top.hero .stack>*+*{margin-top:12px}
+ .shelf section{padding:0 0 34px}.shelf .stack{padding-inline:var(--pad)}
+ .metrics,.ledger>div:last-child{width:100%}
+ .metrics{grid-auto-flow:row;gap:18px}.metrics>div{border-top:1px solid;padding-top:8px}
+ .ledger strong,.metrics strong,#healthcare strong{font-size:19vw}
+ .ledger{gap:26px}.roles{grid-template-columns:1fr;gap:0}
+ .tool-panel,.quiz-options,.tool-panel>*{min-width:0}
+}
+@media(min-width:761px){
+ .room{grid-template-columns:1fr}
+ .room>img{width:100%;height:clamp(420px,52vw,890px);object-fit:cover;object-position:50% 45%}
+ .room .sheet{display:grid;grid-template-columns:1fr 1fr;column-gap:5vw;align-items:center}
+ .room .k,.room .roles{grid-column:1/-1}
+ .room .roles{grid-template-columns:repeat(4,1fr)}
+ .room .cta{justify-self:start}
+}
+@media(min-width:761px){.mini:not(figure:first-child .mini){grid-template-columns:44% 56%}}
+.shelf .stack{flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.shelf .stack>small{align-self:stretch}
+.shelf .stack>p:first-of-type{min-height:4.6em}
+@media(max-width:760px){.shelf .stack>p:first-of-type{min-height:0}}
