@@ -6,3 +6,17 @@ html{background:#fff}body{background:#fff;color:var(--navy);font-family:var(--sa
 .btn-gold{background:#85CED1;color:#102C50}.btn-gold:hover{background:#B8E8EA;color:#102C50}.btn{font-size:.88rem;text-transform:none;letter-spacing:0;border-radius:0}.tinted,.proof-strip,.inquiry-review{background:#ECF9F9}.way-card,.room-card,.intake-form input,.intake-form select,.intake-form textarea,.inquiry-review textarea{background:#fff}.page-header,.closing-band{background:#102C50;color:#fff}.page-header h1{font-family:var(--serif);font-weight:500}.page-header .eyebrow,.hero .eyebrow{color:#85CED1}.hero .lede,.page-header .lede{font-family:var(--sans)}:where(a,button,input,textarea,select,summary):focus-visible{outline:3px solid #C2185B;outline-offset:4px}
 @media(max-width:850px){.nav-inner{flex-wrap:wrap;min-height:72px;gap:12px}.brand-name{font-size:1.8rem}.nav-links{position:static;display:flex;width:100%;gap:12px 20px;flex-wrap:wrap;background:#fff;border:0}.nav-enhanced .nav-toggle{display:block}.nav-enhanced .nav-links{display:none}.nav-enhanced .nav-links.is-open{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:12px 0}.nav-links .nav-start{display:block;text-align:center}.footer-inner{align-items:flex-start}.footer-top{align-items:flex-start}}
 .hero .herocopy .eyebrow{color:#102C50}
+
+/* Unified header: match homepage treatment (white, wordmark, 90px) */
+.site-nav{background:#fff;color:#111;border-bottom:1px solid #111}
+.nav-inner{width:auto;max-width:1720px;min-height:90px;margin:auto;padding:0 clamp(22px,4.6vw,72px);gap:28px}
+.site-nav .brand{width:230px;min-width:170px;max-width:32vw;flex-shrink:1}
+.site-nav .brand-mark{display:block;width:100%;height:auto}
+.nav-links{gap:30px}
+.nav-links a{color:#111;font-size:15px;font-weight:600;padding:0}
+.nav-links a:hover,.nav-links a[aria-current=page]{color:#087d8b;text-decoration:none}
+.nav-links .nav-start{background:#111;color:#fff;padding:15px 20px;min-height:54px;display:inline-flex;align-items:center}
+.nav-links .nav-start:hover{background:#a4f1f3;color:#111}
+.nav-toggle{color:#111;background:none;border:0;padding:10px;font-weight:600}
+@media(max-width:950px){.nav-links{gap:18px}.site-nav .brand{width:190px}.nav-links .nav-start{padding:12px;font-size:14px}}
+@media(max-width:850px){.nav-inner{min-height:68px;gap:13px;padding:0 clamp(22px,4.6vw,72px)}.site-nav .brand{width:184px;max-width:58vw}.nav-links{gap:0}.nav-links a{padding:12px 0}.nav-links .nav-start{justify-content:center;margin-top:10px}}

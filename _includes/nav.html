@@ -1,6 +1,6 @@
 <nav class="site-nav" aria-label="Main navigation">
  <div class="nav-inner">
-  <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-name">Portfolio <em>Haus</em></span></a>
+  <a class="brand" href="{{ '/' | relative_url }}" aria-label="Portfolio Haus home"><img class="brand-mark" src="{{ '/assets/rebrand-20261219/wordmark-z18.svg' | relative_url }}" alt="Portfolio Haus" width="230" height="35"></a>
   <button class="nav-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
   <ul class="nav-links" id="main-navigation">
    {% assign routes = '/#consulting|Consulting,/#courses|Courses,/#tools|Digital Products,/#facilitation|Facilitation,/work/|The Work,/#about|About,/#contact|Let’s talk' | split: ',' %}
