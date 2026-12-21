@@ -10,6 +10,10 @@ if(form){
  const field=id=>document.getElementById(id)
  const {kind,website,note,email}=form.elements
  const draft=field('draft'), message=field('message'),result=field('result')
+ // Paste the Web3Forms access key into data-key on the form to send straight from the page.
+ // With no key, or if sending fails, the visitor gets the ready-to-send email instead.
+ const key=form.dataset.key, send=field('send'), sent=field('sent')
+ if(key)send.textContent='Send it to me'
  const topic=new URLSearchParams(location.search).get('help')
  if(Object.hasOwn(labels,topic)){
    if(!Array.from(kind.options).some(o=>o.value===topic))kind.add(new Option(labels[topic],topic))
@@ -17,6 +21,7 @@ if(form){
  }
  function refresh(){
    draft.hidden=true
+   sent.hidden=true
    result.textContent=''
    website.setCustomValidity('')
    note.setCustomValidity('')
@@ -39,7 +44,7 @@ if(form){
    }catch{website.setCustomValidity('Enter a website like example.com.')}
  }
  website.onblur=normalize
- form.onsubmit=e=>{
+ form.onsubmit=async e=>{
    e.preventDefault()
    normalize()
    checkNote()
@@ -48,6 +53,33 @@ if(form){
    const body=['Hi Lauren,','',subject,website.disabled?'':website.value,note.value.trim(),'','Reply to '+email.value].join('\n').replace(/\n{3,}/g,'\n\n')
    message.value=body
    field('mail').href='mailto:biz.portfoliohaus@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)
+   if(key){
+     if(send.disabled)return
+     send.disabled=true
+     send.textContent='Sending…'
+     sent.hidden=true
+     const stop=new AbortController(),timer=setTimeout(()=>stop.abort(),15000)
+     try{
+       const r=await fetch('https://api.web3forms.com/submit',{method:'POST',signal:stop.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:key,subject:'Portfolio Haus: '+subject,from_name:'portfolio.haus',email:email.value,'Kind of help':subject,Website:website.disabled?'':website.value,message:note.value.trim()||'(left blank)',botcheck:form.elements.botcheck.checked})})
+       const d=await r.json()
+       if(!r.ok||!d.success)throw Error()
+       const done=document.createElement('p')
+       done.className='sent'
+       done.tabIndex=-1
+       done.setAttribute('role','status')
+       done.textContent='Got it. I’ll write you back at '+email.value+' within two business days.'
+       form.replaceWith(done)
+       done.focus()
+       return
+     }catch{
+       send.textContent='Try again'
+       sent.textContent='That didn’t go through, and that’s on my end. Try again, or send it from your own email. I wrote it out for you.'
+       sent.hidden=false
+     }finally{
+       clearTimeout(timer)
+       send.disabled=false
+     }
+   }
    draft.hidden=false
    message.focus()
  }

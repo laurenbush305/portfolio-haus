@@ -81,3 +81,5 @@ body{font-size:18px}.stack>*+*{margin-top:18px}
 /* pictures of real work */
 .made{margin-bottom:72px;align-items:start}.made .shot{aspect-ratio:1264/800;object-fit:cover;object-position:top}.made h2{font-size:clamp(25px,2.3vw,36px);margin:22px 0 10px}.made p{max-width:30em}
 .scene>img.laugh{object-position:50% 12%}
+.sent{font-size:1.35rem;outline:none;overflow-wrap:anywhere}
+#send:disabled{opacity:.7}
